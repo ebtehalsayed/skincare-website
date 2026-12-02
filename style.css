@@ -1,0 +1,95 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fcf6f5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.header-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 50px;
+    border-bottom: 2px solid #fce4ec;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo-area { display: flex; align-items: center; gap: 10px; }
+.logo-img { height: 50px; }
+.logo-text { font-size: 1.5em; font-weight: bold; color: #7a306c; }
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #7a306c;
+    font-weight: 600;
+}
+
+.cart-icon { height: 35px; cursor: pointer; }
+
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table td, table th {
+    border: 1px solid #fce4ec;
+    padding: 12px;
+    text-align: center;
+}
+
+table th { background-color: #d4a373; color: white; }
+
+.product-img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    background-color: #fff;
+    border: 1px solid #eee;
+    padding: 3px;
+    border-radius: 5px;
+}
+
+.btn {
+    background-color: #d4a373;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.action-btn {
+    padding: 5px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 0.9em;
+}
+
+.edit-btn { background-color: #4CAF50; }
+.delete-btn { background-color: #f44336; }
+
+
+.hero-section {
+    background-color: #fce4ec;
+    padding: 80px 20px;
+    margin-bottom: 20px;
+}
